@@ -6,20 +6,20 @@
       "name": "Bao Tin SJC",
       "karat": "24K",
       "content": "999.9",
-      "buy": "13070000",
-      "sell": "13550000",
-      "updated": "2026-12-05 05:00"
+      "buy": "13320000",
+      "sell": "13800000",
+      "updated": "2026-12-05 10:30"
     },
     {
       "name": "Bao Tin 9999",
       "karat": "24K",
       "content": "999.9",
-      "buy": "13070000",
-      "sell": "13570000",
-      "updated": "2026-12-05 05:00"
+      "buy": "13320000",
+      "sell": "13770000",
+      "updated": "2026-12-05 10:30"
     }
   ],
-  "fetchedAt": "2026-12-05T00:17:43.666Z",
+  "fetchedAt": "2026-12-05T09:54:26.593Z",
   "source": "giavang",
   "note": "Chỉ 2 loại BTMC từ giavang.now — server GitHub không kết nối được api.btmc.vn"
 }
