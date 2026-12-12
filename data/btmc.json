@@ -8,7 +8,7 @@
       "content": "999.9",
       "buy": "13200000",
       "sell": "13600000",
-      "updated": "2026-12-12 10:00"
+      "updated": "2026-12-13 00:00"
     },
     {
       "name": "Bao Tin 9999",
@@ -16,10 +16,10 @@
       "content": "999.9",
       "buy": "13200000",
       "sell": "13600000",
-      "updated": "2026-12-12 10:00"
+      "updated": "2026-12-13 00:00"
     }
   ],
-  "fetchedAt": "2026-12-12T04:39:16.852Z",
+  "fetchedAt": "2026-12-12T21:09:13.433Z",
   "source": "giavang",
   "note": "Chỉ 2 loại BTMC từ giavang.now — server GitHub không kết nối được api.btmc.vn"
 }
