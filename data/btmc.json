@@ -7,8 +7,8 @@
       "karat": "24K",
       "content": "999.9",
       "buy": "13050000",
-      "sell": "13600000",
-      "updated": "2026-12-19 05:00"
+      "sell": "13550000",
+      "updated": "2026-12-19 09:30"
     },
     {
       "name": "Bao Tin 9999",
@@ -16,10 +16,10 @@
       "content": "999.9",
       "buy": "13050000",
       "sell": "13450000",
-      "updated": "2026-12-19 05:00"
+      "updated": "2026-12-19 09:30"
     }
   ],
-  "fetchedAt": "2026-12-19T00:56:44.771Z",
+  "fetchedAt": "2026-12-19T07:07:14.855Z",
   "source": "giavang",
   "note": "Chỉ 2 loại BTMC từ giavang.now — server GitHub không kết nối được api.btmc.vn"
 }
